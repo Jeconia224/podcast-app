@@ -1,0 +1,47 @@
+# Create fresh .gitignore
+@"
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.csproj.user
+*.vcxproj.user
+*.vcxproj.filters
+
+# Visual Studio Code
+.vscode/
+
+# Rider
+*.sln.iml
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+# Sensitive files
+appsettings.Development.json
+*.secret
+
+# SQL Server files
+*.mdf
+*.ldf
+
+# User files
+*.rsuser
+*.userprefs
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project files
+*.csproj.user
+"@ | Out-File -FilePath .gitignore -Encoding UTF8

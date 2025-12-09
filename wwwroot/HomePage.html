@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A podcast player to search and listen to your favorite podcasts" />
+    <title>My Podcast</title>
+    <link rel="stylesheet" href="css/Stylesheet.css" />
+
+    <link rel="icon" type="image/x-icon"
+          href="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn2.iconfinder.com%2Fdata%2Ficons%2Fmusic-colored-outlined-pixel-perfect%2F64%2Fmusic-35-1024.png&f=1&nofb=1">
+</head>
+
+<body>
+    <div class="app">
+
+        <!-- ================= HEADER ================= -->
+        <header class="app-header" role="banner">
+            <div class="header-top">
+                <h1 class="page-title">Home</h1>
+
+                <button class="profile-btn" aria-label="Profile">
+                    <svg class="profile-icon" viewBox="0 0 24 24">
+                        <circle cx="12" cy="8" r="4" />
+                        <path d="M4 20c0-4 4-6 8-6s8 2 8 6" />
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Search -->
+            <div class="search-container">
+                <div class="search-wrapper">
+                    <svg class="search-icon" viewBox="0 0 24 24">
+                        <circle cx="11" cy="11" r="7" stroke-width="2" fill="none" />
+                        <line x1="16" y1="16" x2="21" y2="21" stroke-width="2" />
+                    </svg>
+
+                    <input id="search-input" type="text"
+                           placeholder="Search podcasts..." aria-label="Search podcasts" />
+                </div>
+
+                <button id="search-button" class="pill-btn search-btn">Search</button>
+                <button id="back-button" class="secondary-btn hidden">← Back</button>
+            </div>
+
+            <!-- Playlist + Share -->
+            <div class="header-actions">
+                <button id="view-playlist-button" class="pill-btn">My Playlist</button>
+                <button id="share-playlist-button" class="pill-btn pill-outline">Share Playlist</button>
+
+                <div id="loading-indicator" class="loading-indicator hidden">Loading...</div>
+            </div>
+        </header>
+
+        <!-- ================= MAIN CONTENT ================= -->
+        <main class="app-main">
+
+            <!-- Popular Shows -->
+            <section class="section-block">
+                <div class="section-header">
+                    <h2 class="section-title">Popular Shows</h2>
+                    <span class="section-more">&gt;</span>
+                </div>
+
+                <div id="podcasts-section">
+                    <div id="podcasts" class="podcast-row"></div>
+                </div>
+            </section>
+
+            <!-- Continue Listening -->
+            <section class="section-block" id="continue-section">
+                <div class="section-header">
+                    <h2 class="section-title">Continue Listening</h2>
+                    <span class="section-more">&gt;</span>
+                </div>
+
+                <div id="continue-row" class="podcast-row"></div>
+            </section>
+
+            <!-- Trending -->
+            <section class="section-block">
+                <div class="section-header">
+                    <h2 class="section-title">Trending Now</h2>
+                    <span class="section-more">&gt;</span>
+                </div>
+
+                <div id="trending-row" class="podcast-row"></div>
+            </section>
+
+            <!-- Tech -->
+            <section class="section-block">
+                <div class="section-header">
+                    <h2 class="section-title">Tech & Innovation</h2>
+                    <span class="section-more">&gt;</span>
+                </div>
+
+                <div id="tech-row" class="podcast-row"></div>
+            </section>
+
+            <!-- Lifestyle -->
+            <section class="section-block">
+                <div class="section-header">
+                    <h2 class="section-title">Lifestyle & Culture</h2>
+                    <span class="section-more">&gt;</span>
+                </div>
+
+                <div id="lifestyle-row" class="podcast-row"></div>
+            </section>
+
+            <!-- Episodes -->
+            <section id="episodes-section" class="episodes-section hidden">
+                <h2 class="episodes-title">Episodes</h2>
+                <div id="episode-list"></div>
+            </section>
+        </main>
+
+        <!-- ================= BOTTOM NAV ================= -->
+        <footer class="bottom-nav">
+
+            <!-- Home -->
+            <a href="index.html" class="nav-item nav-item-active">
+                <svg viewBox="0 0 24 24" class="nav-icon">
+                    <path d="M12 3L3 10h2v9h6v-5h2v5h6v-9h2z" />
+                </svg>
+                <span>Home</span>
+            </a>
+
+            <!-- Browse -->
+            <a href="browse.html" class="nav-item">
+                <svg viewBox="0 0 24 24" class="nav-icon">
+                    <rect x="3" y="3" width="8" height="8" rx="1" />
+                    <rect x="13" y="3" width="8" height="8" rx="1" />
+                    <rect x="3" y="13" width="8" height="8" rx="1" />
+                    <rect x="13" y="13" width="8" height="8" rx="1" />
+                </svg>
+                <span>Browse</span>
+            </a>
+
+            <!-- Library -->
+            <a href="library.html" class="nav-item">
+                <svg viewBox="0 0 24 24" class="nav-icon">
+                    <rect x="4" y="4" width="4" height="16" rx="1" />
+                    <rect x="10" y="6" width="4" height="14" rx="1" />
+                    <rect x="16" y="8" width="4" height="12" rx="1" />
+                </svg>
+                <span>Library</span>
+            </a>
+
+            <!-- Search -->
+            <a href="search.html" class="nav-item">
+                <svg viewBox="0 0 24 24" class="nav-icon">
+                    <circle cx="11" cy="11" r="5" />
+                    <line x1="15" y1="15" x2="20" y2="20" />
+                </svg>
+                <span>Search</span>
+            </a>
+
+        </footer>
+    </div>
+
+    <!-- ================= MODALS ================= -->
+    <div id="share-modal" class="modal">
+        <div class="modal-content">
+            <button id="close-modal-button" class="modal-close">&times;</button>
+
+            <h3>📤 Share & Import Playlist</h3>
+
+            <h4>Export Playlist</h4>
+            <button id="export-button">Generate Share Link</button>
+            <p id="share-link-output"></p>
+
+            <hr />
+
+            <h4>Import Playlist</h4>
+            <input id="import-input" type="text" placeholder="Paste share link here" />
+            <button id="import-submit-button">Import Playlist</button>
+        </div>
+    </div>
+
+    <script src="js/player.js"></script>>
+</body>
+</html>

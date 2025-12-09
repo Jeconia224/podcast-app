@@ -1,0 +1,160 @@
+[
+  {
+    "ContainingType": "Podcast.Controllers.PodcastController",
+    "Method": "ParsePodcast",
+    "RelativePath": "api/Podcast/parse",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "url",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Podcast.Controllers.PodcastController",
+    "Method": "SavePlaybackState",
+    "RelativePath": "api/Podcast/playbackstate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "state",
+        "Type": "Podcast.Models.PlaybackState",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Podcast.Controllers.PodcastController",
+    "Method": "GetPlaybackState",
+    "RelativePath": "api/Podcast/playbackstate",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "url",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Podcast.Controllers.PodcastController",
+    "Method": "GetAllPlaybackStates",
+    "RelativePath": "api/Podcast/playbackstate/all",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Podcast.Controllers.PodcastController",
+    "Method": "AddToPlaylist",
+    "RelativePath": "api/Podcast/playlist",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "podcast",
+        "Type": "Podcast.Models.Playlist",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Podcast.Controllers.PodcastController",
+    "Method": "GetPlaylist",
+    "RelativePath": "api/Podcast/playlist",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Podcast.Controllers.PodcastController",
+    "Method": "ExportPlaylist",
+    "RelativePath": "api/Podcast/playlist/export",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Podcast.Controllers.PodcastController",
+    "Method": "ImportPlaylist",
+    "RelativePath": "api/Podcast/playlist/import",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "encodedData",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Podcast.Controllers.PodcastController",
+    "Method": "LoadPopularByCountry",
+    "RelativePath": "api/Podcast/popular-by-country",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "countryCode",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Podcast.Controllers.PodcastController",
+    "Method": "SearchPodcasts",
+    "RelativePath": "api/Podcast/search",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "term",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Podcast.Controllers.PodcastController",
+    "Method": "StreamPodcast",
+    "RelativePath": "api/Podcast/stream",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "audioUrl",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

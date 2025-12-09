@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: podcast-app
+    env: docker
+    dockerfilePath: ./Dockerfile
+    autoDeploy: true
+    envVars:
+      - key: ASPNETCORE_ENVIRONMENT
+        value: Production
+      - key: PODCASTINDEX_API_KEY
+        sync: false
+      - key: PODCASTINDEX_API_SECRET
+        sync: false
+    healthCheckPath: /health
+    buildCommand: ""
+    startCommand: ""
+
+databases:
+  - name: podcast-db
+    databaseName: podcast
+    plan: free
+    region: oregon  
